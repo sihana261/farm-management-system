@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Farm Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐄 Daily Farm Management System</h1>
+    <p>Livestock, feeding and expense records in one place</p>
+  </header>
+
+  <div class="summary">
+    <div class="box"><h3 id="totalAnimals">0</h3><p>Animals</p></div>
+    <div class="box"><h3 id="totalExpense">₹0</h3><p>Total Expense</p></div>
+    <div class="box"><h3 id="totalFeed">0</h3><p>Feeding Records</p></div>
+  </div>
+
+  <main>
+    <section>
+      <h2>Livestock</h2>
+      <form id="animalForm">
+        <input id="animalName" placeholder="Animal name / tag" required>
+        <select id="animalType">
+          <option>Cow</option><option>Buffalo</option>
+          <option>Goat</option><option>Hen</option>
+        </select>
+        <input id="milk" type="number" placeholder="Daily output (litres/eggs)" min="0">
+        <button type="submit">Add</button>
+      </form>
+      <ul id="animalList"></ul>
+    </section>
+
+    <section>
+      <h2>Feeding Schedule</h2>
+      <form id="feedForm">
+        <input id="feedAnimal" placeholder="Animal name / tag" required>
+        <input id="feedType" placeholder="Feed (hay, grain...)" required>
+        <input id="feedTime" type="time" required>
+        <button type="submit">Add</button>
+      </form>
+      <ul id="feedList"></ul>
+    </section>
+
+    <section>
+      <h2>Expenses</h2>
+      <form id="expenseForm">
+        <input id="expTitle" placeholder="Expense (medicine, feed...)" required>
+        <input id="expAmount" type="number" placeholder="Amount (₹)" min="0" required>
+        <input id="expDate" type="date" required>
+        <button type="submit">Add</button>
+      </form>
+      <ul id="expenseList"></ul>
+    </section>
+  </main>
+
+  <footer>Built by Sihana Thasnim</footer>
+  <script src="script.js"></script>
+</body>
+</html>
